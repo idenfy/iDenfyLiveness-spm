@@ -3,15 +3,15 @@
 
 import PackageDescription
 
-let version = "9.3.0"
+let version = "9.3.1"
 
 enum Checksums {
-    static let iDenfyInternalLoggerChecksum = "c1330c38d85189b8b033513e544b2373e7b6d72f93372916d832941c15d6fa2f"
-    static let FaceTecSDKChecksum = "943917878c750babcb8f760fa24990aa7430de5652a41425d62e72dd98d6154f"
-    static let iDenfyLivenessChecksum = "f39b77d0d959f5346034654ae8dced11bb7161c1ebd2503723e390f09bab2232"
-    static let idenfyviewsChecksum = "8cdd349f318491ea2796cc4987de26cd606c2ab7363f051296b5d60fd910636b"
-    static let iDenfySDKChecksum = "e1502401f98f6561a8635fd810d6252246980dfdd07722ebb15a99771ffd86ce"
-    static let idenfycoreChecksum = "54cb0c67fc18811e9e0de4880caedc590f24afa0a4181cb71700483f6e8f1f1b"
+    static let iDenfyInternalLoggerChecksum = "cc2ee01e679f595863add2e9c2645765bb57bb7fda358d6f14755aa608b2efbf"
+    static let FaceTecSDKChecksum = "2a4498847fe69efb59190686fa0f2d2a48a78e86cbc7f19bbc81ab8863889bf3"
+    static let iDenfyLivenessChecksum = "b11ae99e45799789d1660aa13a462bd31e85860bc889271daa1f547d75c79d4e"
+    static let idenfyviewsChecksum = "203fe2447cfa6e3ef50b6b90af22c14e054e3d5dc67aeeeb9cea24227d521244"
+    static let iDenfySDKChecksum = "c749c9de07a4db7a8a8c6a2ccb915ffe993fa0d56a2dba4e53b404b2d25184f0"
+    static let idenfycoreChecksum = "adc004450dcd69b86b4068dc5ab9e7e8b4ee9cb2c6321b9bcc043a34263a2a2f"
 }
 
 let package = Package(
